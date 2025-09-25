@@ -1,0 +1,7 @@
+DirectoryIndex login.php index.php index.html
+Options -MultiViews
+
+RewriteEngine On
+RewriteBase /
+# Se pediu só a raiz "/", manda para /login.php com 302
+RewriteRule ^$ login.php [R=302,L]
